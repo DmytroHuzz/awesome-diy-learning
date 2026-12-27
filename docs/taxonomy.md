@@ -11,7 +11,7 @@ Six broad categories plus flexible topics and tags avoid a deep hierarchy. The s
 | Woodworking | 16 |
 | Woodcarving and whittling | 3 |
 | Leatherworking | 3 |
-| Sewing and textile arts | 19 |
+| Sewing and textile arts | 20 |
 | Knitting and crochet | 2 |
 | Weaving and basketry | 3 |
 | Ceramics and pottery | 4 |

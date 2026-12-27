@@ -6,7 +6,7 @@
 
 Topics: Woodworking, Woodcarving and whittling, Leatherworking, Sewing and textile arts, Knitting and crochet, Weaving and basketry, Ceramics and pottery, Bookbinding, Paper crafts and origami, Metalworking and blacksmithing, Jewelry making, Musical instrument making.
 
-44 checked listings; 15 preserved research/reference entries. Cross-topic resources may appear on more than one page.
+44 checked listings; 16 preserved research/reference entries. Cross-topic resources may appear on more than one page.
 
 ## Checked listings
 
@@ -66,6 +66,7 @@ These are not project recommendations. `needs-review` means a specific question 
 - [Class Central — Crafts Courses](../docs/catalogue-details.md#class-central-crafts-courses) — `reference-only`; access: `open`.
 - [Crafts Council — Family Workshops](../docs/catalogue-details.md#crafts-council-family-workshops) — `needs-review`; access: `unverified`.
 - [Crafts Council — Free Craft PDFs](../docs/catalogue-details.md#crafts-council-free-craft-pdfs) — `needs-review`; access: `unverified`.
+- [Free Beginner Cross Stitch Patterns](../docs/catalogue-details.md#z-ax-free-beginner-cross-stitch-patterns) — `needs-review`; access: `open`.
 - [Maiwa — Natural Dye Tutorials](../docs/catalogue-details.md#maiwa-natural-dye-tutorials) — `reference-only`; access: `free-registration`.
 - [Michaels — Free Projects](../docs/catalogue-details.md#michaels-free-projects) — `needs-review`; access: `unverified`.
 - [Sculpd Clay School — Free Basics](../docs/catalogue-details.md#sculpd-clay-school-free-basics) — `needs-review`; access: `unverified`.
