@@ -11492,6 +11492,74 @@
         ]
       },
       "featured": false
+    },
+    {
+      "id": "z-ax-free-beginner-cross-stitch-patterns",
+      "title": "Free Beginner Cross Stitch Patterns",
+      "url": "https://z-ax.com/crossstitch/tools/free-beginner-cross-stitch-patterns/",
+      "creator": "Z-AX (publisher of the Cross Stitch Tracker app)",
+      "description": "Stitch a small counted cross stitch heart, star, mushroom or tree from a free chart with a DMC colour key.",
+      "primary_category": "traditional-crafts",
+      "topics": [
+        "sewing-and-textile-arts"
+      ],
+      "tags": [
+        "cross-stitch"
+      ],
+      "formats": [
+        "article",
+        "patterns"
+      ],
+      "approaches": [
+        "pattern-or-plan"
+      ],
+      "difficulty": "beginner",
+      "free_access": {
+        "status": "open",
+        "details": "Charts and starting instructions are on the web page with no account; the page also promotes the publisher's Android app, which is not needed for the project."
+      },
+      "beginner_project_url": "https://z-ax.com/crossstitch/tools/free-beginner-cross-stitch-patterns/",
+      "tools": [
+        "Size 24 tapestry needle"
+      ],
+      "materials": [
+        "14 count Aida fabric",
+        "DMC stranded cotton floss, one skein per colour"
+      ],
+      "workspace": {
+        "type": "tabletop",
+        "details": "Editorial assessment: a small hand-held project worked at a table."
+      },
+      "duration": null,
+      "cost_band": "low",
+      "screen_time": "minimal",
+      "languages": [
+        "en"
+      ],
+      "beginner_suitable": true,
+      "safety": {
+        "risk": "low",
+        "notes": []
+      },
+      "review": {
+        "level": "source-checked",
+        "disposition": "needs-review",
+        "last_verified": "2026-12-27",
+        "evidence": [
+          {
+            "url": "https://z-ax.com/crossstitch/tools/free-beginner-cross-stitch-patterns/",
+            "checked_on": "2026-12-27",
+            "kind": "source",
+            "notes": "Contributor is affiliated with the publisher. Page serves four charts (9 x 8, 11 x 11, 11 x 10, 9 x 11 stitches) with DMC keys and a How to start section: 2 strands on 14 count Aida, size 24 tapestry needle, stitch outward from the centre. Independent review needed."
+          }
+        ]
+      },
+      "editorial_notes": [
+        "Submitted by a contributor affiliated with the publisher; independent review is requested before listing."
+      ],
+      "provenance": null,
+      "repair": null,
+      "featured": false
     }
   ]
 }

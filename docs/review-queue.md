@@ -4,7 +4,7 @@
 
 [Home](../README.md) · [Quality criteria](quality-criteria.md) · [All review decisions](source-review.md)
 
-## Unresolved candidates (14)
+## Unresolved candidates (15)
 
 Each entry below received a review attempt. These are not project recommendations: the notes identify what access, completeness, credibility or safety question still needs resolution. A timeout or bot block alone does not establish a broken link or paywall.
 
@@ -14,6 +14,7 @@ Each entry below received a review attempt. These are not project recommendation
 - [Crafts Council — Free Craft PDFs](catalogue-details.md#crafts-council-free-craft-pdfs) — The all-ages resource page returned an access block. Official search identifies downloadable activities, including kite making, but the linked complete worksheet still needs direct inspection.
 - [Crafty Time with Dave](catalogue-details.md#crafty-time-with-dave) — The maker’s miniature-project homepage is readable, but the representative recycled log-cabin tutorial failed retrieval. The complete free build and its tool list remain to be checked.
 - [Emma Tildesley — Oriental Lily Watercolour](catalogue-details.md#emma-tildesley-oriental-lily-watercolour) — The artist explicitly targets painters with some watercolor experience, correcting the beginner implication. The blog links a purportedly free Patreon lesson, but that post could not be retrieved; account requirements and full video access remain unresolved.
+- [Free Beginner Cross Stitch Patterns](catalogue-details.md#z-ax-free-beginner-cross-stitch-patterns) — Submitted by a contributor affiliated with the publisher; independent review is requested before listing.
 - [iFixit — Laptop Cleaning Project](catalogue-details.md#ifixit-laptop-cleaning-project) — The six-step community guide is readable, but it does not address internal battery isolation before brushing the board/fan. Hold pending comparison with Lenovo’s exact-model service procedure and a clearer power/ESD safety review.
 - [Instructables — Studio Projects](catalogue-details.md#instructables-studio-projects) — Both text retrieval and a browser attempt exposed no usable collection content. The student-project collection’s completeness and current free access could not be established; this is not evidence that every destination is broken.
 - [Makers Making Change](catalogue-details.md#makers-making-change) — The assistive-device library is public, but project-file links require registration and agreement to its terms. The inspected IKEA utensil-handle example depends on discontinued cutlery, so it is not a reproducible current starter project.

@@ -1575,6 +1575,37 @@ Null metadata is shown as Unknown. Source setup notes are research claims, not i
 
 - Row 119: [Framework Laptop — Official Guides](https://guides.frame.work/c/Framework_Laptop) — Start here: no-pressure approach / Deconstruct · Repair · Upgrade — Free Guided Learning / Resources / Repair and upgrade computers and gadgets. Setup: Medium.
 
+<a id="z-ax-free-beginner-cross-stitch-patterns"></a>
+
+## Free Beginner Cross Stitch Patterns
+
+[Z-AX (publisher of the Cross Stitch Tracker app)](https://z-ax.com/crossstitch/tools/free-beginner-cross-stitch-patterns/) — Stitch a small counted cross stitch heart, star, mushroom or tree from a free chart with a DMC colour key.
+
+- **ID:** z-ax-free-beginner-cross-stitch-patterns
+- **Category:** Traditional crafts
+- **Topics:** sewing-and-textile-arts
+- **Format:** article, patterns
+- **Approach:** pattern-or-plan
+- **Level:** Beginner
+- **Access:** open — Charts and starting instructions are on the web page with no account; the page also promotes the publisher's Android app, which is not needed for the project.
+- **Review:** source-checked / needs-review
+- **Last independently verified:** 2026-12-27
+- **Tools:** Size 24 tapestry needle
+- **Materials:** 14 count Aida fabric, DMC stranded cotton floss, one skein per colour
+- **Workspace:** Editorial assessment: a small hand-held project worked at a table.
+- **Duration:** Unknown
+- **Cost band:** low
+- **Screen time:** minimal
+- **Languages:** en
+- **Beginner suitability:** True
+- **Safety risk:** low
+- **Representative project:** [Start here](https://z-ax.com/crossstitch/tools/free-beginner-cross-stitch-patterns/)
+
+**Evidence and editorial notes**
+
+- [source evidence](https://z-ax.com/crossstitch/tools/free-beginner-cross-stitch-patterns/), 2026-12-27: Contributor is affiliated with the publisher. Page serves four charts (9 x 8, 11 x 11, 11 x 10, 9 x 11 stitches) with DMC keys and a How to start section: 2 strands on 14 count Aida, size 24 tapestry needle, stitch outward from the centre. Independent review needed.
+- Submitted by a contributor affiliated with the publisher; independent review is requested before listing.
+
 <a id="gathered-macrame"></a>
 
 ## Gathered — crocheted and macramé vase hanger
